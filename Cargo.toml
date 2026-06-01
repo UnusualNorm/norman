@@ -1,0 +1,12 @@
+[package]
+name = "norman"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenv = "0.15.0"
+env_logger = "0.11.10"
+ollama-rs = "0.3.4"
+serenity = "0.12.5"
+tiny_bail = "0.7.0"
+tokio = { version = "1.52.3", features = ["full"] }
